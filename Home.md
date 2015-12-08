@@ -23,5 +23,9 @@ Meteor tutorial
 ElasticSearch Tuto
 ---------------
 [start 1](http://joelabrahamsson.com/elasticsearch-101/)
+
 [start 2](http://exploringelasticsearch.com/)
+
 [start 3](https://dzone.com/articles/elasticsearch-getting-started)
+
+[developpez](http://zenika.developpez.com/tutoriels/java/installation-configuration-elasticsearch/)
