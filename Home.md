@@ -29,3 +29,5 @@ ElasticSearch Tuto
 [start 3](https://dzone.com/articles/elasticsearch-getting-started)
 
 [developpez](http://zenika.developpez.com/tutoriels/java/installation-configuration-elasticsearch/)
+
+[Cheat tools ES](http://elasticsearch-cheatsheet.jolicode.com/)
