@@ -31,3 +31,5 @@ ElasticSearch Tuto
 [developpez](http://zenika.developpez.com/tutoriels/java/installation-configuration-elasticsearch/)
 
 [Cheat tools ES](http://elasticsearch-cheatsheet.jolicode.com/)
+
+[Many Querries, interesting for ES](http://blog.florian-hopf.de/2013/08/getting-started-with-elasticsearch-part.html)
