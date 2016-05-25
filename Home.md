@@ -33,3 +33,5 @@ ElasticSearch Tuto
 [Cheat tools ES](http://elasticsearch-cheatsheet.jolicode.com/)
 
 [Many Querries, interesting for ES](http://blog.florian-hopf.de/2013/08/getting-started-with-elasticsearch-part.html)
+
+[Customize ES Kiabana](http://www.first8.nl/blog/controlling-a-kibana-dashboard-with-a-custom-form/)
